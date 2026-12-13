@@ -210,26 +210,21 @@
     display: block;
 }>
         
-nav {
-    display: flex;
+header nav {
+    display: flex !important;
+    flex-direction: row !important;
     align-items: center;
+    justify-content: flex-end;
     gap: 25px;
-    margin: 0;
-    padding: 0;
 }
 
-nav li {
+header nav li {
     list-style: none;
+    display: inline-block;
 }
 
-nav a {
+header nav a {
     text-decoration: none;
-    color: var(--muted);
-    transition: color 0.3s ease;
-}
-
-nav a:hover {
-    color: var(--gold);
 }
         
     </style>
