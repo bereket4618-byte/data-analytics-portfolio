@@ -245,6 +245,47 @@ header nav a {
     color: var(--muted);
     font-size: 17px;
 }
+
+        
+.skills-section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.skills-section h2 {
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 30px 20px;
+    transition: 0.3s ease;
+}
+
+.skill:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.skill h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.skill p {
+    color: var(--muted);
+}
+
             
     </style>
 </head>
@@ -321,45 +362,44 @@ header nav a {
 
 </section>
     
-    <section id="skills">
+    
+<section id="skills" class="skills-section">
 
-        <h2>Technical Skills</h2>
+    <h2>Technical Skills</h2>
 
-        <div class="skills">
+    <div class="skills">
 
-            <div class="skill">
-                <h3>Python</h3>
-                <p>Programming</p>
-            </div>
-
-            <div class="skill">
-                <h3>SQL</h3>
-                <p>Databases</p>
-            </div>
-
-            <div class="skill">
-                <h3>Data Analysis</h3>
-                <p>Data exploration</p>
-            </div>
-
-            <div class="skill">
-                <h3>Data Science</h3>
-                <p>Learning machine learning</p>
-            </div>
-
-            <div class="skill">
-                <h3>HTML</h3>
-                <p>Web structure</p>
-            </div>
-
-            <div class="skill">
-                <h3>CSS</h3>
-                <p>Web design</p>
-            </div>
-
+        <div class="skill">
+            <h3>Python</h3>
+            <p>Programming</p>
         </div>
 
-    </section>
+        <div class="skill">
+            <h3>SQL</h3>
+            <p>Databases</p>
+        </div>
+
+        <div class="skill">
+            <h3>Data Analysis</h3>
+            <p>Data exploration</p>
+        </div>
+
+        <div class="skill">
+            <h3>Data Science</h3>
+            <p>Learning machine learning</p>
+        </div>
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Web structure</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Web design</p>
+        </div>
+
+    </div>
 
 </section>
     
